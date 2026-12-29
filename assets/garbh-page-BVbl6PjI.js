@@ -1,0 +1,1 @@
+/* empty css                    *//* empty css              */import{t as e}from"./garbh-config-BMMH1-ak.js";e();var t=new URLSearchParams(location.search).get(`status`),n=document.querySelector(`[data-pay-failed]`);n&&t&&t!==`succeeded`&&(n.hidden=!1,document.querySelector(`[data-pay-ok]`)?.setAttribute(`hidden`,``));
