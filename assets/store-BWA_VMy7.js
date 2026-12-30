@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-P2Xu9kJm.js";var e=(new URLSearchParams(location.search).get(`from`)||`store`).slice(0,40);document.querySelectorAll(`a[data-from]`).forEach(t=>{t.href+=`?from=${encodeURIComponent(e)}`});
